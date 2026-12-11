@@ -1,0 +1,11 @@
+# Challenge data and generated files are not part of this repository
+*.zip
+*.npy
+*.csv
+*.pth
+*.pt
+*.pdf
+X_*/
+Y_*/
+.ipynb_checkpoints/
+desktop.ini

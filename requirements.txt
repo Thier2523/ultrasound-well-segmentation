@@ -1,0 +1,9 @@
+torch
+torchvision
+transformers
+segmentation-models-pytorch
+numpy
+pandas
+opencv-python
+matplotlib
+seaborn
